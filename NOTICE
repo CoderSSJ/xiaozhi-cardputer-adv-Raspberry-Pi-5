@@ -1,0 +1,16 @@
+XiaoZhi Cardputer-Adv × Raspberry Pi 5
+Copyright (c) 2026 孙士杰 (CoderSSJ) <static_ssj@outlook.com>
+
+This project's original additions, refactors, board extensions (BMI270 IMU driver,
+Chinese Wi-Fi configuration UI, USB Pocket Terminal, Raspberry Pi 5 MCP bridge),
+companion Raspberry Pi scripts, and documentation are licensed under the
+PolyForm Noncommercial License 1.0.0 (see LICENSE).
+
+Commercial use of the above additions and modifications is prohibited without
+prior written permission from the author. For commercial licensing inquiries,
+please contact static_ssj@outlook.com.
+
+Upstream Attribution:
+This project is built upon xiaozhi-esp32 (https://github.com/78/xiaozhi-esp32),
+which is licensed under the MIT License. The original upstream MIT license and
+copyright notice are preserved in LICENSE-UPSTREAM.

@@ -454,6 +454,10 @@ private:
         }
     }
 
+    bool ShouldReconnectOnConfigModeExit() const override {
+        return !wifi_config_mode_.load();
+    }
+
     void ExitWifiConfigMode(bool connected) {
         ESP_LOGI(TAG, "Exiting keyboard WiFi config mode (connected=%d)", connected ? 1 : 0);
         wifi_connect_cancel_.store(true);

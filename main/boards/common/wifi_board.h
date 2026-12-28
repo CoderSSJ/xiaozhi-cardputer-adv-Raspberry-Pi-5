@@ -22,6 +22,13 @@ protected:
     void OnNetworkEvent(NetworkEvent event, const std::string& data = "");
 
     /**
+     * Whether exiting Config AP should automatically trigger TryWifiConnect().
+     * Boards with an interactive on-device WiFi scanner override this to avoid
+     * restarting Config AP while stopping it for an exclusive STA scan.
+     */
+    virtual bool ShouldReconnectOnConfigModeExit() const { return true; }
+
+    /**
      * Start WiFi connection attempt
      */
     void TryWifiConnect();

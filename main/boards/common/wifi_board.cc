@@ -142,8 +142,10 @@ void WifiBoard::OnNetworkEvent(NetworkEvent event, const std::string& data) {
         case NetworkEvent::WifiConfigModeExit:
             ESP_LOGI(TAG, "WiFi config mode exited");
             in_config_mode_ = false;
-            // Try to connect with the new credentials
-            TryWifiConnect();
+            if (ShouldReconnectOnConfigModeExit()) {
+                // Try to connect with the new credentials
+                TryWifiConnect();
+            }
             break;
         default:
             break;

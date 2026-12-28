@@ -184,6 +184,8 @@ void WifiConfigUI::DoWifiScan() {
         wifi_manager.StopConfigAp();
     }
     wifi_manager.StopStation();
+    esp_wifi_scan_stop();
+    esp_wifi_stop();
 
     esp_err_t err = esp_wifi_set_mode(WIFI_MODE_STA);
     if (err != ESP_OK) {
